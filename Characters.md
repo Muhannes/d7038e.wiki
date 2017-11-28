@@ -3,7 +3,7 @@ At the start of the game, one random player becomes the "Monster".
 The monsters objective is to kill all the humans.
 
 **Monster abilities:**
-* Fast
+* Fast - Rush
 * Big
 * poor hearing
 * Strong
