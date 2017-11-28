@@ -6,6 +6,7 @@
 * Footsteps 
 * monster sound 
 * breathing/hold breath
+* Death scream
 ## Interactions
 * Monster punch, one hit kill
 * Traps - Slow, blind, freeze
