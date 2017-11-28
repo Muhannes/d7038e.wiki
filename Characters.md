@@ -7,6 +7,7 @@ The monsters objective is to kill all the humans.
 * Big
 * poor hearing
 * Strong
+* Red visual filter - Blood visual!
 ## Human
 All the players who do not start as the monster becomes humans. 
 The objective for the humans is to survive and escape the monster.
