@@ -6,6 +6,7 @@ TODO!
 * Lobby with friends only (private)
 ### Servers
 * Lobby server
+* Chat server 
 ### Messages
 * Join
 * etc.
