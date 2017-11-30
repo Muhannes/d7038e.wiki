@@ -1,6 +1,8 @@
 # How, what and when to send packages
 TODO!
 ## Setup phase
+### Servers
+* Lobby server
 ### Messages
 * Join
 * etc.
