@@ -5,6 +5,10 @@ TODO!
 * Join
 * etc.
 ## Play phase
+### Servers
+* Dynamic environment (Rats, spawning levers)
+* Physics
+* Game Stats (non critical)
 ### Messages
 ## End phase
 ### Messages
