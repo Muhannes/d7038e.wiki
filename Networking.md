@@ -6,7 +6,8 @@ TODO!
 * Lobby with friends only (private)
 ### Servers
 * Lobby server
-* Chat server 
+* Chat server - With a chat service, the players within the game container can communicate. Separating the chat from
+game servers, the chat server can crash without affecting the other services.
 ### Messages
 * Join
 * etc.
