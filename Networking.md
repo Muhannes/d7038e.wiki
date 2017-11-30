@@ -2,6 +2,8 @@
 All in docker containers.
 TODO!
 ## Setup phase
+### Features
+* Lobby with friends only (private)
 ### Servers
 * Lobby server
 ### Messages
