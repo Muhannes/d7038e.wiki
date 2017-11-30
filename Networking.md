@@ -1,4 +1,5 @@
 # How, what and when to send packages
+All in docker containers.
 TODO!
 ## Setup phase
 ### Servers
@@ -11,6 +12,8 @@ TODO!
 * Dynamic environment (Rats, spawning levers)
 * Physics
 * Game Stats (non critical)
+run all in one container, but keep
+divided into these three categories. This way it will be simple to divide them into multiple servers.
 ### Messages
 ## End phase
 ### Messages
