@@ -6,7 +6,6 @@ TODO!
 * Lobby with friends only (private)
 ### Servers
 * Lobby server - The lobby contains multiple game containers that will detach when a game starts. By detaching from lobby server at start of game, the game is not affected if the lobby server crashes. If however the lobby crashes, all connected games (not yet started) crash too.
-* Chat server - With a chat service, the players within the game container can communicate. Separating the chat from game servers, the chat server can crash without affecting the other services.
 ### Messages
 * Join(username) - client tells server what username it wants.
 * JoinLobbyRoom - Client requests to join a lobby room.
@@ -24,3 +23,9 @@ divided into these three categories. This way it will be simple to divide them i
 ### Messages
 ## End phase
 ### Messages
+## Chat service
+With a chat service, the players within the game container can communicate. Separating the chat from game servers.
+### Servers
+* Chat server - The chat server can crash without affecting the other services.
+### Messages
+* ChatMessage - Simple message containing a text and maybe a game/lobby ID.
