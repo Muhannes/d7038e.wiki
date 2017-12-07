@@ -15,8 +15,18 @@ TODO!
 ## Play phase
 ### Servers
 * Dynamic environment (Rats, spawning levers)
+
 * Physics
+
 * Game Stats (data not required to be sent superfast)
+** Number of traps
+** Amount of HP
+** Stamina
+** Players alive
+** Number of monsters
+** Notify player died
+** Notify winners / Losers
+
 
 Run all in one container, but keep
 divided into these three categories. This way it will be simple to divide them into multiple servers.
