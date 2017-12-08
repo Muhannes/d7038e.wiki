@@ -14,6 +14,9 @@ TODO!
 * Ready - Clients tells server it is ready to start.
 ## Play phase
 ### Services
+#### Setup service
+* places out players
+* decides who is monster
 #### NPC (Rats and levers)
 #### Physics Service 
 * Player (Pos, vel)
