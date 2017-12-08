@@ -5,7 +5,9 @@ TODO!
 ### Features
 * Lobby with friends only (private)
 ### Servers
-* Lobby server - The lobby contains multiple game containers that will detach when a game starts. By detaching from lobby server at start of game, the game is not affected if the lobby server crashes. If however the lobby crashes, all connected games (not yet started) crash too.
+#### Lobby server 
+* The lobby contains multiple game containers that will detach when a game starts. By detaching from lobby server at start of game, the game is not affected if the lobby server crashes. If however the lobby crashes, all connected games (not yet started) crash too.
+* The master of all games, i.e. game servers connect to lobby.
 ### Messages
 * Join(username) - client tells server what username it wants.
 * JoinLobbyRoom - Client requests to join a lobby room.
