@@ -1,6 +1,6 @@
 # How, what and when to send packages
 ## Overview of network setup
-![The Server Setup](https://imgur.com/SyVrqII)
+[Link to picture of network setup](https://imgur.com/SyVrqII)
 
 (Almost) All in docker containers.
 ## Setup phase
