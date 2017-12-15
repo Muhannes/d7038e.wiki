@@ -1,6 +1,8 @@
 # How, what and when to send packages
-All in docker containers.
-TODO!
+## Overview of network setup
+![The Server Setup](https://imgur.com/SyVrqII)
+
+(Almost) All in docker containers.
 ## Setup phase
 ### Features
 * Lobby with friends only (private)
